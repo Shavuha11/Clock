@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(2, 12, 46);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#time {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    background-color: rgb(5, 2, 29);
+    box-shadow: 0 0 10px 10px rgba(4, 104, 186, 0.15);
+    border-radius: 10px;
+    padding: 0 70px;
+}
+
+.number {
+    color: white;
+    font-size: 55px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.colon {
+    animation: colon 1s ease-in-out infinite;
+}
+
+@keyframes colon {
+    0%, 50% {
+        opacity: 1;
+    } 51%,  100% {
+        opacity: 0;
+    }
+} 
